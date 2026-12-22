@@ -1,5 +1,7 @@
 # makefun-sokoban-solver-20261121
 
+[简体中文](README.zh-CN.md)
+
 [![make.fun · sokoban-solver-01-run-20261121](https://make.fun/badge/sokoban-solver-01-run-20261121.svg)](https://make.fun/bounty/sokoban-solver-01-run-20261121?utm_source=github&utm_medium=readme&utm_campaign=sokoban-solver-01-run-20261121)
 [![rank](https://make.fun/badge/sokoban-solver-01-run-20261121/clouddrive-code/makefun-sokoban-solver-20261121/rank.svg)](https://make.fun/bounty/sokoban-solver-01-run-20261121/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=sokoban-solver-01-run-20261121)
 [![reward](https://make.fun/badge/sokoban-solver-01-run-20261121/clouddrive-code/makefun-sokoban-solver-20261121/reward.svg)](https://make.fun/bounty/sokoban-solver-01-run-20261121?utm_source=github&utm_medium=readme&utm_campaign=sokoban-solver-01-run-20261121)
